@@ -2,7 +2,7 @@
 
 Sitio web de Muebles El Cambalache: muebles y taller de tapicería en Chía, Cundinamarca.
 
-**Web:** https://miguelkometa03-hue.github.io/muebles-cambalache/
+**Web:** https://miguelkometa03-hue.github.io/Muebles-Cambalache/
 
 ## Contacto
 
