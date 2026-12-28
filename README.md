@@ -1,0 +1,34 @@
+# Muebles El Cambalache
+
+Sitio web de Muebles El Cambalache: muebles y taller de tapicería en Chía, Cundinamarca.
+
+**Web:** https://miguelkometa03-hue.github.io/muebles-cambalache/
+
+## Contacto
+
+- WhatsApp: +57 312 549 6364
+- Dirección: Cr. 11 # 12-50, Chía, Cundinamarca
+- Lunes a viernes: 8:00 a. m. a 6:00 p. m.
+- Domingo (horario especial): 2:00 a 6:00 p. m.
+
+## Qué incluye
+
+- Catálogo de 19 fotos con filtro por categoría
+- Cotización por WhatsApp (botones y formulario)
+- Servicios de tapicería y restauración
+
+## Archivos
+
+- `index.html`: la página completa (HTML, estilos y código)
+- `portada.jpg`: imagen de portada
+- `img/`: logo y fotos del catálogo
+
+## Cómo editar
+
+- **Contacto y horario:** al final de `index.html`, en el bloque `NEGOCIO`. El horario también está en este README.
+- **Productos:** cada uno es un bloque `<article>` en la sección `catalogo`. Sube la foto a `img/` y copia un bloque. Actualiza también la lista `servicio` del formulario y el contador de referencias.
+- **Precios y descripciones:** aún no están publicados.
+
+## Publicación
+
+GitHub Pages, desde la rama `main`.
