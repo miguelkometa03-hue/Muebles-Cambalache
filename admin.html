@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin | Muebles Cambalache</title>
+<link rel="icon" href="img/emblema.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 system-ui,sans-serif;background:#f6f2ec;color:#2b1d12}
+header{background:#2b1d12;color:#fff;padding:.75rem 1rem;display:flex;justify-content:space-between;align-items:center}
+nav{display:flex;gap:.4rem;overflow-x:auto;padding:.75rem 1rem;background:#fff;position:sticky;top:0;z-index:2}
+main{max-width:56rem;margin:0 auto;padding:1rem}
+button,.btn{font:inherit;font-weight:700;border:0;border-radius:999px;padding:.6rem 1.1rem;background:#efeae3;color:#4a2f1b;cursor:pointer;text-decoration:none;display:inline-block;white-space:nowrap}
+button.p{background:#4a2f1b;color:#fff}button.x{background:#fbe9e7;color:#9b2c1c}
+input,select,textarea{font:inherit;width:100%;padding:.65rem .8rem;border:1px solid #d9cdbd;border-radius:.7rem;background:#fff}
+label{display:block;font-size:.8rem;font-weight:700;margin-top:.7rem}
+.card{background:#fff;border:1px solid #e2d8ca;border-radius:1rem;padding:1rem;margin-bottom:.8rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}.grid .card{margin:0}
+.num{font-size:2rem;font-weight:800}.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:.8rem}
+img.mini{width:88px;height:88px;object-fit:contain;background:#efeae3;border-radius:.7rem}
+#aviso{position:fixed;left:1rem;right:1rem;bottom:1rem;background:#2b1d12;color:#fff;padding:.8rem 1rem;border-radius:.8rem;z-index:5}
+[hidden]{display:none!important}
+</style></head><body>
+<header><strong>Muebles Cambalache · Admin</strong><button id="salir" hidden>Salir</button></header>
+<main id="entrar"><form class="card" id="login">
+<label for="correo">Correo</label><input id="correo" type="email" autocomplete="username" required>
+<label for="clave">Contraseña</label><input id="clave" type="password" autocomplete="current-password" required>
+<div class="row"><button class="p">Entrar</button><a href="./">Volver a la web</a></div>
+</form></main>
+<nav id="tabs" hidden></nav>
+<main id="vista" hidden></main>
+<div id="aviso" role="status" hidden></div>
+<script src="js/supabase.js"></script><script src="js/config.js"></script><script src="js/admin.js"></script>
+</body></html>

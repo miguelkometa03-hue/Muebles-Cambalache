@@ -33,3 +33,9 @@ Sitio web de Muebles Cambalache: muebles y taller de tapicería en Chía, Cundin
 ## Publicación
 
 GitHub Pages, con GitHub Actions (`.github/workflows/pages.yml`). Cada cambio en `main` se publica solo.
+
+## Administrador
+
+Panel en `admin.html`: dashboard, clientes, catálogo y precios, videos y archivos.
+
+Los datos viven en Supabase (proyecto Shield sheep, tablas `mc_*` y almacenamiento `mc-archivos`). Para dar acceso a alguien: crear el usuario en Supabase (Authentication → Users) y agregar su id a la tabla `mc_admins`.
