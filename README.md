@@ -21,8 +21,8 @@ Sitio web de Muebles Cambalache: muebles y taller de tapicería en Chía, Cundin
 ## Archivos
 
 - `index.html`: la página completa (HTML, estilos y código)
-- `portada.jpg`: imagen de portada
-- `img/`: logo y fotos del catálogo
+- `catalogo.jpg`: hoja de catálogo (botón "Abrir catálogo")
+- `img/`: fondo de portada, emblema y fotos del catálogo
 
 ## Cómo editar
 
